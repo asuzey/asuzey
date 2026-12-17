@@ -105,7 +105,6 @@ Currently rebuilding my C# / Unity foundation and learning PHP with Laravel.
 2. &#127860; Forked [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser)
 3. &#127793; Created branch `main` in [asuzey/Mini-Catalog-Flutter](https://github.com/asuzey/Mini-Catalog-Flutter)
 4. &#127793; Created branch `main` in [asuzey/TaskFlow-Backend](https://github.com/asuzey/TaskFlow-Backend)
-5. &#127793; Created branch `main` in [asuzey/Web-CRUD-Project](https://github.com/asuzey/Web-CRUD-Project)
 <!--END_SECTION:activity-->
 
 <p align="center">
