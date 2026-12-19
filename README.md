@@ -103,7 +103,6 @@ Currently rebuilding my C# / Unity foundation and learning PHP with Laravel.
 <!--START_SECTION:activity-->
 1. &#127793; Created branch `chore/security-deps-update` in [asuzey/agent-browser](https://github.com/asuzey/agent-browser)
 2. &#127860; Forked [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser)
-3. &#127793; Created branch `main` in [asuzey/Mini-Catalog-Flutter](https://github.com/asuzey/Mini-Catalog-Flutter)
 <!--END_SECTION:activity-->
 
 <p align="center">
